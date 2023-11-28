@@ -70,6 +70,7 @@ rtc:removeEventListener(eventName: string, listenerKey: string)
 ```
 
 Removes the listener for `listenerKey` from the listener array for `eventName`.
+*You seriously shouldn’t need this.*
 
 Parameters:
 | Name | Type | Description |
@@ -96,7 +97,7 @@ rtc:Stop()
 ```
 
 Stops the receiving from, and removes the ability to send data to the backend server.
-- This function does the following:
+This function does the following:
 - Disables the ability to call `rtc:SendData()`.
 - Disconnects the `MessagingService` subscription.
 - Deletes the connection on the backend server.
