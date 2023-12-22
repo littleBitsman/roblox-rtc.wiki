@@ -1,5 +1,6 @@
 ## Module Download
 [Roblox RTC Module](https://create.roblox.com/marketplace/asset/14549265835/Real-Time-Communications-Module)
+*Note: this isn't up to date; will be updated soon.*
 
 ## Require
 ```lua
